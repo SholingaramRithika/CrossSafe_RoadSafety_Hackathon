@@ -29,11 +29,7 @@ Tests: `npm test`. The map needs internet for OpenStreetMap tiles and Leaflet (l
 ## 6. Results
 Automated tests: 6 passing (5 risk-engine unit tests, 1 API test covering all routes, validation, persistence, admin auth). No field results exist yet; no impact is claimed.
 
-## 7. Demo and pitch links
-- Demo video (≤2 min): **[ADD GOOGLE DRIVE LINK]**
-- Pitch deck: **[ADD GOOGLE DRIVE LINK]**
-
-## 8. Team
+## 7. Team
 **Team RoadSight**
 - S Rithika Sri
 - Snigdha Surabhi
