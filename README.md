@@ -35,8 +35,8 @@ Automated tests: 6 passing (5 risk-engine unit tests, 1 API test covering all ro
 
 ## 8. Team
 **Team RoadSight**
-- S Rithika Sri: [add role]
-- Snigdha Surabhi: [add role]
+- S Rithika Sri
+- Snigdha Surabhi
 
 ## Known limitations
 - Storage is a JSON file (not SQLite/Supabase); fine for a demo, not for concurrent production use.
