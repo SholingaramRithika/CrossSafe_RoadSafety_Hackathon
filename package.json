@@ -1,0 +1,1 @@
+{"name":"crosssafe","version":"0.1.0","private":true,"scripts":{"start":"node src/server.js","seed":"node src/seed.js","test":"node --test test/risk.test.js test/api.test.js"},"dependencies":{"express":"^4.19.2"},"engines":{"node":">=18"}}
